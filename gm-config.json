@@ -18,7 +18,7 @@
     "expiresAtUtc": null
   },
   "announcement": {
-    "enabled": false,
+    "enabled": true,
     "id": "welcome-1",
     "title": "Welcome to Shubham Game",
     "message": "Explore games and save your favourites.",
