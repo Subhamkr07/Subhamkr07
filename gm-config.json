@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "revision": 3,
+  "applicationId": "com.shubham.games",
+  "refreshIntervalMinutes": 360,
+  "updates": {
+    "enabled": false,
+    "latestVersionCode": 1,
+    "latestVersionName": "1.0",
+    "minimumSupportedVersionCode": 1,
+    "downloadUrl": null,
+    "releaseNotes": ""
+  },
+  "maintenance": {
+    "enabled": false,
+    "message": "Games are temporarily unavailable. Please try again soon.",
+    "expiresAtUtc": null
+  },
+  "announcement": {
+    "enabled": false,
+    "id": "welcome-1",
+    "title": "Welcome to Shubham Game",
+    "message": "Explore games and save your favourites.",
+    "showOnce": true,
+    "expiresAtUtc": null
+  },
+  "officialWebsite": "https://game.skrp.tech/",
+  "disabledGameSlugs": []
+}
