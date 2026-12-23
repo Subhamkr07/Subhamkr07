@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
-  "revision": 3,
+  "revision": 4,
   "applicationId": "com.shubham.games",
   "refreshIntervalMinutes": 360,
   "updates": {
     "enabled": false,
+    "mandatoryUpdate": false,
     "latestVersionCode": 1,
     "latestVersionName": "1.0",
     "minimumSupportedVersionCode": 1,
