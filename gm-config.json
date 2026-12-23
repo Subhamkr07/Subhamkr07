@@ -13,7 +13,7 @@
     "releaseNotes": ""
   },
   "maintenance": {
-    "enabled": false,
+    "enabled": true,
     "message": "Games are temporarily unavailable. Please try again soon.",
     "expiresAtUtc": null
   },
