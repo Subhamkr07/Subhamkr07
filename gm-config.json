@@ -4,13 +4,13 @@
   "applicationId": "com.shubham.games",
   "refreshIntervalMinutes": 360,
   "updates": {
-    "enabled": false,
-    "mandatoryUpdate": false,
-    "latestVersionCode": 1,
-    "latestVersionName": "1.0",
-    "minimumSupportedVersionCode": 1,
-    "downloadUrl": null,
-    "releaseNotes": ""
+    "enabled": true,
+    "mandatoryUpdate": true,
+    "latestVersionCode": 3,
+    "latestVersionName": "2.1",
+    "minimumSupportedVersionCode": 2.1,
+    "downloadUrl": https://game.skrp.tech/app/Shubham%20Games%20v2.1.apk,
+    "releaseNotes": "Amit you must update this app"
   },
   "maintenance": {
     "enabled": false,
